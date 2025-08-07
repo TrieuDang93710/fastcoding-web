@@ -1,0 +1,123 @@
+{
+	"info": {
+		"_postman_id": "a3f3f14c-4d0d-4a55-aa14-cd74bf34ef69",
+		"name": "test-fastcoding-server",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "24132544"
+	},
+	"item": [
+		{
+			"name": "news",
+			"item": [
+				{
+					"name": "get all",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": "{{LOCAL_BASE}}/api/v1/news"
+					},
+					"response": []
+				},
+				{
+					"name": "add new",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"What my clients say about my work!\",\r\n    \"content\": \"Great Designer, does great work and is very flexible with change. if you’re a programmer and are looking for UI/UX designer is definitely well qualified for the job.\",\r\n    \"image\": \"/images/slide/image_1.svg\",\r\n    \"create_by\": \"James Quincey,CEO of Coca ColA\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{LOCAL_BASE}}/api/v1/news"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "project",
+			"item": [
+				{
+					"name": "get all",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{LOCAL_BASE}}/api/v1/projects"
+					},
+					"response": []
+				},
+				{
+					"name": "add new",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"Clicon - eCommerce Marketplace Website\",\r\n    \"description\": \"👉 Relik is a beautiful, simple, developer-friendly, highly customizable admin dashboard template with a 💎 high-quality UI & well-organized Figma file🔥.\",\r\n    \"category\": \"website\",\r\n    \"role\": \"Product Designer. Webflow Developer\",\r\n    \"provide\": \"UI/UX Designer. Webflow Development. Product Marketing. Website Content Writing\",\r\n    \"duration\": \"Jul 2015 - Jan 2016\",\r\n    \"client\": \"Clicon - Ralph Edwards\",\r\n    \"client_designation\": \"This slide is 100% editable. Adapt it to your needs and capture your audience’s attention.\",\r\n    \"create_by\": \"CLICON - RALPH EDWARDS\",\r\n    \"content\": \"Aliquam lacinia nisi ut massa rutrum, ut rutrum augue accumsan. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam sit amet lacus nisi. Ut ut felis eu orci elementum hendrerit id ut est. Curabitur erat risus, porttitor vel nisi vitae, consequat dignissim dolor. Phasellus pulvinar erat magna, vitae laoreet metus sollicitudin non. Aliquam placerat commodo facilisis. Donec libero urna, rutrum quis finibus sit amet, venenatis eget odio.\",\r\n    \"goal\": \"Our goal was to create an extensive library of components and assets to help designers wireframe their web projects faster. Over the course of 5 months I designed more than 400 layout components in 30 categories (each prepared for desktop, tablet & phone screens), 128 icons, 56 user journey map elements and over 100 user interface elements. You can easily customize and combine them when working on your wireframes.\",\r\n    \"prod_brand\": \"Aside from that, I was in touch with the Director of Product and the InVision tech team to report issues and bugs that I found within the software, as well as to propose improvements regarding certain functionalities. It was exciting to see how the product evolved and improved with each update during this short time.\",\r\n    \"statement\": \"E-commerce provides an easy way to sell products to a large customer base. However, there is a lot of competition among multiple e-commerce sites. When users land on an e-commerce site, they expect to find what they are looking for quickly and easily. Also, users are not sure about the brands or the actual products they want to purchase. They have a very broad idea about what they want to buy. Many customers nowadays search for their products on Google rather than visiting specific e-commerce sites.\",\r\n    \"problem\": \"Low Findability or Discoverability. Overly Complex Registration Process. Seens that are ten times better than you. Mobile Menu Overload, or the Hamburger and Kebab Problem. Listen, mobile navigation is tough.. Too Many Calls to Action. This is a really common issue we see on a lot of sites.\",\r\n    \"solution\": \"Provide a user behavior guide for new users.. Go for higher-fidelity wireframes. Just start designing and accept the consequences. Document typical behavioral patterns and feedback loops to achieve consistency when working on a large team.. Animate and annotate your wireframes. Use little details to strengthen and enhance your proposed solutions.. Tackle the challenging parts of the UI first.. Create an animated prototype, Honesty & Flexibility. Embrace (& plan) the breakage of your design processes.. Don’t wait for perfect wireframes to create the visual style. Get on with it, and embrace the crossover of changes.. Break your project into manageable chunks, define the user journeys, and then prototype the hard stuff first.\",\r\n    \"image\": \"https://res.cloudinary.com/dmdzyoslx/image/upload/v1754456971/Image_yliwdh.svg\",\r\n    \"albums\": [\r\n        \"https://res.cloudinary.com/dmdzyoslx/image/upload/v1754456971/Image_yliwdh.svg\",\r\n        \"https://res.cloudinary.com/dmdzyoslx/image/upload/v1754456971/Image_yliwdh.svg\"\r\n    ],\r\n    \"feedback\": \"Great Designer, does great work and is very flexible with change. if you’re a programmer and are looking for UI/UX designer is definitely well qualified for the job.. James Quincey, CEO of Clicon\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{LOCAL_BASE}}/api/v1/projects"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "blog",
+			"item": [
+				{
+					"name": "get all",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": "{{LOCAL_BASE}}/api/v1/blogs"
+					},
+					"response": []
+				},
+				{
+					"name": "add new",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"time\": \"15 Jan, 2021\",\r\n    \"time_read\": \"5 Min read\",\r\n    \"view\": \"95,741 View\",\r\n    \"image\": \"https://res.cloudinary.com/dmdzyoslx/image/upload/v1754456971/Image_yliwdh.svg\",\r\n    \"content\": {\r\n        \"title\": \"Why does a week have 7 days?\",\r\n        \"first\": {\r\n            \"question\": \"Why does a week have 7 days?\",\r\n            \"description\": \"There’s only one thing that every single culture, religion, and country in the world, agrees on? and it’s that there are only seven days in the week. Not one more or not one less. The reason why we organize our lives around a 7-day week is, quite literally, above our heads. Like many other calendars, today's Gregorian calendar is ultimately based on the phases of the Moon. It takes the Moon around 29.5 days to cycle through all Moon phases. For everyday purposes, this is a fairly long and impractical time span, so it makes sense to break it down into smaller segments.; Enter the Babylonians. This ancient society, which lived in Mesopotamia in what is now Iraq, rounded the Moon cycle down to 28 days and divided this time span into 4 periods of 7 days each, using leap days to stay in sync with the Moon phases in the long run. This 7-day structure is also believed to have ultimately informed a number of popular creation myths, such as the Book of Genesis in the Hebrew and Christian Bibles, which states that God created the world in seven days: six days of work followed by one day of rest.\",\r\n            \"image\": \"https://res.cloudinary.com/dmdzyoslx/image/upload/v1754456971/Image_yliwdh.svg\"\r\n        },\r\n        \"second\": {\r\n            \"question\": \"📌 Named after gods and planets\",\r\n            \"description\": \"Thousands of years ago there was no iPhone or watches to tell the time. So they would look up at the planet and their positions to guess it! They saw seven planets including the sun and the moon. Believe that each had superpowers. so they started to worship them. One planet will be the God of Justice, one planet will be the god of love. And just like that, every planet becomes a god. They wanted this god to watch over them 24/7. So they assign on god to every hour of the day. and eventually, they even gave a whole day to each. AND THAT’S HOW WE ENDED UP WITH 7 DAYS FOR 7 GODS.; Enter the Babylonians. This ancient society, which lived in Mesopotamia in what is now Iraq, rounded the Moon cycle down to 28 days and divided this time span into 4 periods of 7 days each, using leap days to stay in sync with the Moon phases in the long run. This 7-day structure is also believed to have ultimately informed a number of popular creation myths, such as the Book of Genesis in the Hebrew and Christian Bibles, which states that God created the world in seven days: six days of work followed by one day of rest.; The names of the 7 days of the week in most Latin-based languages come from the Roman calendar, which related each day to 7 celestial bodies considered to be gods: the Sun, the Moon, Mercury, Venus, Mars, Jupiter, and Saturn. The English language has retained the planet names for Saturday, Sunday, and Monday. However, the names for the other days of the week have been replaced by their equivalent Norse or Germanic gods.\",\r\n            \"image\": \"https://res.cloudinary.com/dmdzyoslx/image/upload/v1754456971/Image_yliwdh.svg\"\r\n        },\r\n        \"third\": {\r\n            \"question\": \"⚪ When is the weekend?\",\r\n            \"description\": \"As the first day of the week varies in different cultures, so does the weekend. The Christian or Western world marks Sunday as their day of rest and worship, while Muslims refer to Friday as their day of rest and prayer. The Jewish calendar counts Saturday – the Sabbath – as the day of rest and worship. Both Saturdays and Sundays are common days of rest in the calendar. Calendars in some countries use a separate color for the weekends and reserve the black or gray fonts for the weekdays, Monday through Friday.\"\r\n        },\r\n        \"fourth\": {\r\n            \"question\": \"🙏 52 Weeks & 1 day\",\r\n            \"description\": \"A common year roughly adds up to 52 weeks of 7 days each plus 1 day – or 2 days, if it's a leap year. However, countries vary on exactly how they present and number the of weeks in their calendar.\"\r\n        },\r\n        \"five\": {\r\n            \"question\": \"👍 Some years have 53 weeks\",\r\n            \"description\": \"The weeks of the year in a Gregorian calendar are numbered from week 1 to week 52 or 53. If a year, and week 1, starts on a Thursday, then the weeks are shifted so that there will be 53 weeks in that year. These week numbers are commonly used in some European and Asian countries; but not so much in the United States.; Avid astronomers and astrologers, the Babylonians developed a kind of horoscope around 500 BCE where each day of the week was assigned to one of the classical planets – the seven non-fixed celestial bodies visible to the naked eye. These are the Sun, the Moon, Mars, Mercury, Jupiter, Venus, and Saturn. Some historical sources claim that the connection between the days of the week and the classical planets was introduced later by the ancient Greeks.\",\r\n            \"image\": \"https://res.cloudinary.com/dmdzyoslx/image/upload/v1754456971/Image_yliwdh.svg\"\r\n        }\r\n    }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{LOCAL_BASE}}/api/v1/blogs"
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "LOCAL_BASE",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
